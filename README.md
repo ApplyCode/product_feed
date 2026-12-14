@@ -58,7 +58,7 @@ No AWS or always-on server. The workflow in `.github/workflows/refresh-feed.yml`
 |--------|----------|---------|
 | `BIGCOMMERCE_STORE_HASH` | Yes | `abc123` |
 | `BIGCOMMERCE_ACCESS_TOKEN` | Yes | your API token |
-| `STORE_URL` | Yes | `https://foxylocks.com` |
+| `STORE_URL` | Yes | `https://xxx.com` |
 | `CURRENCY_CODE` | No | `GBP` (defaults to USD) |
 | `CURRENCY_SYMBOL` | No | `£` (defaults to $) |
 | `ONLY_VISIBLE_PRODUCTS` | No | `true` |
